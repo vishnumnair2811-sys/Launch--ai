@@ -1,0 +1,14 @@
+{
+  "name": "launchdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page and business dashboard with Google OAuth onboarding.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
